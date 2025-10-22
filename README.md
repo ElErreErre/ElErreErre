@@ -3,7 +3,7 @@
 ## 🧑‍💻 Sobre mí
 Soy estudiante de programación con pasión por **la lógica, la optimización y el desarrollo limpio**.  
 Me gusta entender cómo funcionan las cosas por dentro y encontrar la forma más eficiente de resolver un problema.  
-Actualmente sigo aprendiendo **Java** y me interesa especialmente el desarrollo **backend** y la estructura de datos.
+Actualmente estoy cursando **2º DAM** y me interesa especialmente el desarrollo **backend** y la estructura de datos.
 
 ---
 
@@ -11,6 +11,7 @@ Actualmente sigo aprendiendo **Java** y me interesa especialmente el desarrollo 
 💬 Lenguajes:
 - Java ☕  
 - Kotlin
+- Python
 - HTML / CSS  
 
 🧩 Otras herramientas:
