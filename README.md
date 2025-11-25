@@ -22,46 +22,13 @@ Actualmente estoy cursando **2º DAM** y me interesa especialmente el desarrollo
 
 ---
 
-## 💡 Proyecto destacado: *Eliminador de duplicados en una lista*
+## 🚀 Qué aporto como desarrollador
 
-### 🧩 Problema
-Mientras trabajaba con listas de datos, me encontré con un error que duplicaba elementos y afectaba los cálculos.  
-Para solucionarlo, creé un pequeño programa que limpia los valores repetidos automáticamente.
-
----
-
-### 💻 Código
-
-```java
-import java.util.*;
-
-public class LimpiarDuplicados {
-    public static void main(String[] args) {
-        List<String> nombres = Arrays.asList("Ana", "Luis", "Ana", "María", "Luis", "Carlos");
-
-        // Convertir la lista en un LinkedHashSet elimina duplicados y mantiene el orden
-        Set<String> sinDuplicados = new LinkedHashSet<>(nombres);
-
-        System.out.println("Lista original: " + nombres);
-        System.out.println("Sin duplicados: " + sinDuplicados);
-    }
-}
-```
-
----
-
-### ⚙️ Tecnologías usadas
-- **Java Collections Framework**  
-- **List**, **Set** y **LinkedHashSet**  
-- Impresión por consola  
-
----
-
-### 🧠 Reflexión
-Este fragmento representa algo importante para mí como programador:  
-> No se trata solo de hacer que el código funcione, sino de hacerlo **de forma elegante y eficiente**.  
-
-Aprendí que muchas veces la solución no está en escribir más, sino en **conocer mejor las herramientas del lenguaje**.  
+- Código claro y mantenible
+- Facilidad para entender problemas complejos
+- Buenas prácticas en control de versiones
+- Motivación por aprender herramientas y patrones nuevos
+- Capacidad para trabajar tanto solo como en equipo
 
 ---
 
